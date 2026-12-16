@@ -1,54 +1,97 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="1024" height="1024">
   <defs>
-    <radialGradient id="bg" cx="50%" cy="38%" r="75%">
-      <stop offset="0%" stop-color="#1b3a78"/>
-      <stop offset="100%" stop-color="#0a1735"/>
+    <radialGradient id="bg" cx="35%" cy="28%" r="85%">
+      <stop offset="0%" stop-color="#27508f"/>
+      <stop offset="55%" stop-color="#132a58"/>
+      <stop offset="100%" stop-color="#081226"/>
+    </radialGradient>
+    <radialGradient id="warm" cx="22%" cy="18%" r="45%">
+      <stop offset="0%" stop-color="#ffd98a" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ffd98a" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="bowl" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="72%" stop-color="#eef2f8"/>
-      <stop offset="100%" stop-color="#c6d4e8"/>
+      <stop offset="55%" stop-color="#f4f8fe"/>
+      <stop offset="100%" stop-color="#c9d9ef"/>
     </linearGradient>
     <linearGradient id="rice" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#f2ead8"/>
+      <stop offset="70%" stop-color="#fbf6ea"/>
+      <stop offset="100%" stop-color="#efe6d2"/>
     </linearGradient>
     <linearGradient id="whale" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#4b86f0"/>
-      <stop offset="100%" stop-color="#2b57b8"/>
+      <stop offset="0%" stop-color="#5c9bff"/>
+      <stop offset="100%" stop-color="#2d5fc9"/>
     </linearGradient>
+    <linearGradient id="steam" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.05"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#040b1c" flood-opacity="0.55"/>
+    </filter>
   </defs>
-  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
-  <circle cx="380" cy="110" r="56" fill="#ffcf5a" opacity="0.16"/>
-  <g stroke="#b9c6da" stroke-width="3" fill="none" opacity="0.65" stroke-linecap="round">
-    <path d="M212 148 C196 126 228 112 212 86"/>
-    <path d="M256 140 C240 116 272 102 256 74"/>
-    <path d="M300 148 C284 126 316 112 300 86"/>
+
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="112" fill="url(#warm)"/>
+  <g fill="#ffffff" opacity="0.5">
+    <circle cx="420" cy="96" r="2.6"/><circle cx="384" cy="60" r="1.8"/><circle cx="458" cy="160" r="2"/>
+    <circle cx="70" cy="120" r="2.2"/><circle cx="104" cy="70" r="1.6"/><circle cx="48" cy="390" r="2"/>
+    <circle cx="456" cy="372" r="1.8"/><circle cx="410" cy="424" r="2.4"/>
   </g>
+
+  <!-- steam -->
+  <g fill="none" stroke="url(#steam)" stroke-width="14" stroke-linecap="round">
+    <path d="M206 236 C190 204 226 188 208 152"/>
+    <path d="M256 228 C238 192 278 172 258 130"/>
+    <path d="M306 236 C290 204 326 188 308 152"/>
+  </g>
+
+  <!-- soft shadow under bowl -->
+  <ellipse cx="256" cy="420" rx="150" ry="26" fill="#040b1c" opacity="0.55" filter="url(#soft)"/>
+
   <!-- rice mound -->
-  <path d="M126 256 C126 202 170 166 256 166 C342 166 386 202 386 256 Z" fill="url(#rice)" stroke="#1d376f" stroke-width="10" stroke-linejoin="round"/>
-  <g fill="#e3d8c2">
-    <ellipse cx="196" cy="216" rx="9" ry="5" transform="rotate(-20 196 216)"/>
-    <ellipse cx="252" cy="196" rx="9" ry="5" transform="rotate(14 252 196)"/>
-    <ellipse cx="312" cy="214" rx="9" ry="5" transform="rotate(-10 312 214)"/>
-    <ellipse cx="228" cy="238" rx="9" ry="5" transform="rotate(8 228 238)"/>
-    <ellipse cx="290" cy="238" rx="9" ry="5" transform="rotate(-16 290 238)"/>
+  <g filter="url(#shadow)">
+    <path d="M118 296 C92 252 128 214 172 222 C170 168 228 146 268 178 C300 138 368 154 376 212 C418 212 438 258 404 296 Z"
+          fill="url(#rice)" stroke="#1c376c" stroke-width="9" stroke-linejoin="round"/>
   </g>
-  <!-- bowl -->
-  <path d="M86 248 H426 C426 356 356 416 256 416 C156 416 86 356 86 248 Z" fill="url(#bowl)" stroke="#1d376f" stroke-width="12" stroke-linejoin="round"/>
-  <path d="M100 286 H412" stroke="#2f5bb5" stroke-width="10" stroke-linecap="round" opacity="0.85"/>
-  <path d="M120 316 H392" stroke="#8fb1e8" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+  <g fill="none" stroke="#d9cdb5" stroke-width="4" stroke-linecap="round" opacity="0.9">
+    <path d="M182 236 q8 -8 16 0"/><path d="M224 204 q8 -8 16 0"/><path d="M272 196 q8 -8 16 0"/>
+    <path d="M322 216 q8 -8 16 0"/><path d="M252 252 q8 -8 16 0"/><path d="M304 258 q8 -8 16 0"/>
+    <path d="M200 268 q8 -8 16 0"/><path d="M350 254 q8 -8 16 0"/>
+  </g>
+
+  <!-- bowl body -->
+  <g filter="url(#shadow)">
+    <path d="M88 288 C98 372 168 432 256 432 C344 432 414 372 424 288 Z" fill="url(#bowl)" stroke="#1c376c" stroke-width="10" stroke-linejoin="round"/>
+  </g>
+  <!-- foot -->
+  <path d="M206 428 H306 C306 444 298 450 282 450 H230 C214 450 206 444 206 428 Z" fill="#dfe9f7" stroke="#1c376c" stroke-width="8" stroke-linejoin="round"/>
+  <!-- rim -->
+  <ellipse cx="256" cy="288" rx="168" ry="34" fill="#f8fbff" stroke="#1c376c" stroke-width="10"/>
+  <ellipse cx="256" cy="288" rx="168" ry="34" fill="none" stroke="#2f5bb5" stroke-width="4" opacity="0.85"/>
+  <path d="M104 304 C136 330 188 342 256 342 C324 342 376 330 408 304" fill="none" stroke="#2f5bb5" stroke-width="6" opacity="0.65" stroke-linecap="round"/>
+  <!-- gloss -->
+  <path d="M126 332 C142 382 188 408 232 414" fill="none" stroke="#ffffff" stroke-width="9" opacity="0.8" stroke-linecap="round"/>
+
   <!-- whale emblem -->
-  <g transform="translate(226 330) scale(1.05)">
-    <path d="M18 28 C18 12 36 4 52 4 C72 4 86 16 86 32 C86 44 78 52 68 55 C60 62 42 62 32 54 C24 48 18 40 18 28 Z" fill="url(#whale)"/>
-    <path d="M84 30 C98 24 110 28 118 42 C108 46 98 42 92 34 Z" fill="url(#whale)"/>
-    <circle cx="34" cy="26" r="4" fill="#0e2147"/>
-    <circle cx="35.5" cy="24.5" r="1.4" fill="#fff"/>
-    <path d="M42 40 C48 45 58 46 64 41" stroke="#bfe0ff" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <g transform="translate(196 338)">
+    <path d="M0 30 C0 12 22 0 48 0 C78 0 100 15 100 34 C100 50 86 60 66 62 C46 66 24 62 12 52 C4 46 0 38 0 30 Z" fill="url(#whale)"/>
+    <path d="M96 32 C112 22 128 24 138 40 C128 48 114 46 104 38 Z" fill="url(#whale)"/>
+    <path d="M10 44 C34 64 78 62 98 44 C90 58 72 66 50 66 C32 66 18 58 10 44 Z" fill="#bfdcff" opacity="0.85"/>
+    <circle cx="28" cy="26" r="5" fill="#0d2148"/>
+    <circle cx="30" cy="24" r="1.8" fill="#ffffff"/>
+    <path d="M52 42 C58 48 68 48 74 42" fill="none" stroke="#0d2148" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
   </g>
+
   <!-- sparkles -->
   <g fill="#ffd45a">
-    <path d="M418 170 l8 20 20 8 -20 8 -8 20 -8 -20 -20 -8 20 -8 z"/>
-    <path d="M92 180 l5 13 13 5 -13 5 -5 13 -5 -13 -13 -5 13 -5 z" opacity="0.9"/>
+    <path d="M420 132 l7 18 18 7 -18 7 -7 18 -7 -18 -18 -7 18 -7 z"/>
+    <path d="M92 154 l5 13 13 5 -13 5 -5 13 -5 -13 -13 -5 13 -5 z" opacity="0.9"/>
+    <path d="M446 260 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3 z" opacity="0.75"/>
   </g>
 </svg>
