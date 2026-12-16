@@ -1,0 +1,4 @@
+# Selected by: dsh plugin --profile web add /absolute/path/dsh-go-rice-meter
+- insert:
+    - id: dsh-go-rice-meter
+      name: dsh-go-rice-meter

@@ -1,0 +1,53 @@
+{
+  "name": "dsh-go-rice-meter",
+  "version": "0.9.1",
+  "description": "把 DeepSeek token 账单做成一只会滚的干饭碗：实时 tok/s 采用当前峰/谷价计费、余额同步扣减、峰谷倒计时、干饭账本、预算预警与双主题（不锈钢盆 / 青花碗），支持 DSH Go / DSH Web。",
+  "descriptionEn": "Turn your DeepSeek token bill into a rolling rice bowl: real-time tok/s billed at the current peak/off-peak rate, live balance deduction, peak/valley countdown, a rice ledger, budget alerts and two themes (stainless-steel bowl / blue-and-white porcelain bowl), for DSH Go / DSH Web.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "check": "node --check lib/index.js && node --check lib/client.js && node --check lib/peak.js"
+  },
+  "engines": {
+    "dsh": ">=0.3.0-rc.2 <0.4.0-0"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "dsh-bundle",
+    "dsh-go",
+    "balance",
+    "cost",
+    "damage"
+  ],
+  "author": "xiawangao",
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiawangao/dsh-go-rice-meter.git"
+  },
+  "homepage": "https://github.com/xiawangao/dsh-go-rice-meter#readme",
+  "bugs": {
+    "url": "https://github.com/xiawangao/dsh-go-rice-meter/issues"
+  }
+}
