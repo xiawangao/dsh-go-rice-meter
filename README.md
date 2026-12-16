@@ -1,5 +1,8 @@
 # dsh-go-rice-meter
 
+<p align="center"><img src="assets/avatar.svg" width="140" alt="dsh-go-rice-meter"></p>
+
+
 把 DeepSeek 的 token 账单做成一只会滚的干饭碗：聊天页浮层实时显示白饭余额与这一刻正在烧的钱，单价行带峰/谷价和下一次切换倒计时；点开是一本按北京时间日记账的干饭账本。  
 不飘字、不抢眼：紧凑 144px 卡片、两套可切换主题（不锈钢盆 / 青花碗）、卡片内滚动数字按花费主导项变色，空闲自动退成一颗小碗。  
 支持 DSH Go 手机 App（本机引擎）与 DSH Web / Desktop；无外链资源、无构建步骤、无额外依赖，数据只在本机与你的 DeepSeek 账户 / API 之间流动。
