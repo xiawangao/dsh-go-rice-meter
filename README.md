@@ -1,6 +1,6 @@
 # dsh-go-rice-meter
 
-<p align="center"><img src="https://raw.githubusercontent.com/xiawangao/dsh-go-rice-meter/master/assets/avatar.svg" width="140" alt="dsh-go-rice-meter"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/xiawangao/dsh-go-rice-meter/master/assets/avatar.png" width="140" alt="dsh-go-rice-meter"></p>
 
 
 把 DeepSeek 的 token 账单做成一只会滚的干饭碗：聊天页浮层实时显示白饭余额与这一刻正在烧的钱，单价行带峰/谷价和下一次切换倒计时；点开是一本按北京时间日记账的干饭账本。  
