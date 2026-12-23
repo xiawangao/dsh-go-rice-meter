@@ -1,8 +1,8 @@
 {
   "name": "dsh-go-rice-meter",
-  "version": "0.9.1",
-  "description": "把 DeepSeek token 账单做成一只会滚的干饭碗：实时 tok/s 采用当前峰/谷价计费、余额同步扣减、峰谷倒计时、干饭账本、预算预警与双主题（不锈钢盆 / 青花碗），支持 DSH Go / DSH Web。",
-  "descriptionEn": "Turn your DeepSeek token bill into a rolling rice bowl: real-time tok/s billed at the current peak/off-peak rate, live balance deduction, peak/valley countdown, a rice ledger, budget alerts and two themes (stainless-steel bowl / blue-and-white porcelain bowl), for DSH Go / DSH Web.",
+  "version": "1.2.1",
+  "description": "把 DeepSeek token 账单做成一只会滚的干饭碗：实时 tok/s 采用当前峰/谷价计费、余额同步扣减、米量随余额增减、这一口明细与连击称号、柔和暴击提示、30 秒速度条、峰谷倒计时、干饭账本、预算细条、四主题（不锈钢锅 / 青花瓷碗 / 电饭煲 / 极夜终端）以及经典/灵动/极简风格预设、三种数字跳动与三种 WebAudio 音效包，支持 DSH Go / DSH Web。",
+  "descriptionEn": "Turn your DeepSeek token bill into a rolling rice bowl: real-time tok/s billed at the current peak/off-peak rate, live balance deduction, balance-linked rice level, a bite-by-bite row with combo titles, a soft crit cue, a 30-second speed spark, peak/valley countdown, a rice ledger, a thin budget bar, four themes (stainless-steel pot / blue-and-white porcelain bowl / rice cooker / midnight terminal), classic/lively/minimal presets, three digit motion styles and three WebAudio sound packs for DSH Go / DSH Web.",
   "type": "module",
   "main": "lib/index.js",
   "exports": {
